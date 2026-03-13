@@ -1,0 +1,34 @@
+# Grafana .gitignore
+
+# Data directories
+data/
+loki/data/
+
+# Logs
+*.log
+logs/
+
+# Plugins (if built locally)
+plugins/
+
+# Environment files
+.env
+.env.local
+
+# Node modules (if any)
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Docker volumes (if applicable)
+docker-volumes/
